@@ -1,6 +1,6 @@
 import { Code2, Database, Server, ShieldCheck, Terminal } from 'lucide-react';
 
-const icons = [Code2, Server, Database, Terminal, ShieldCheck, Code2];
+const icons = [Code2, Server, Code2, Database, Terminal, ShieldCheck, Code2];
 
 function Skills({ skills }) {
   return (
