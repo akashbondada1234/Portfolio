@@ -10,7 +10,7 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ProjectModal from './components/ProjectModal';
 import PortfolioAssistant from './components/PortfolioAssistant';
-import { getAssistantReply, downloadResume, profile, projects, skills } from './portfolioData';
+import { getAssistantReply, downloadResume, viewResume, profile, projects, skills } from './portfolioData';
 
 function Main() {
   const [open, setOpen] = useState(false);
@@ -40,7 +40,7 @@ function Main() {
 
   return (
     <>
-      <Header open={open} setOpen={setOpen} onDownload={downloadResume} />
+      <Header open={open} setOpen={setOpen} onView={viewResume} />
       <main>
         <Hero profile={profile} onDownload={downloadResume} />
         <section className="proof-strip"><div><b>B.Sc + MCA</b><span>Computer Science → Applications · 2019–2024</span></div><div><b>Java + Python</b><span>Development direction</span></div><div><b>Production Support</b><span>Training exposure</span></div><div><b>Apigee</b><span>API management exposure</span></div><div><b>Hyderabad</b><span>Open to opportunities</span></div></section>
