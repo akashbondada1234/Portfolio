@@ -14,7 +14,7 @@ export const skills = [
   { title: 'Data', items: ['MySQL', 'SQLite', 'Oracle 19C', 'SQL Server', 'PL/SQL', 'RDBMS Design', 'Normalization', 'Joins', 'Indexing', 'Transactions'] },
   { title: 'Systems & Tools', items: ['Linux / Unix', 'Bash', 'Git', 'GitHub', 'Maven', 'Jenkins', 'Eclipse', 'VS Code', 'MySQL Workbench'] },
   { title: 'API & Support Exposure', items: ['Apigee Edge/X', 'OAuth 2.0', 'JWT', 'API Keys', 'Quota', 'Spike Arrest', 'Splunk', 'AppDynamics', 'Autosys', 'ITIL'] },
-  { title: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript ES6 basics', 'Thymeleaf', 'Bootstrap'] }
+  { title: 'Frontend', items: ['React', 'HTML5', 'CSS3', 'JavaScript ES6 basics', 'Thymeleaf', 'Bootstrap'] }
 ];
 
 export const projects = [
